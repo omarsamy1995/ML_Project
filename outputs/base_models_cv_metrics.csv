@@ -1,0 +1,5 @@
+model_name,cv_rmse_mean,cv_rmse_std,cv_mae_mean,cv_mae_std,cv_r2_mean,cv_r2_std,fit_and_cv_seconds,artifact_path
+lightgbm,0.519,0.0284,0.4078,0.0188,0.9169,0.0136,1.63,artifacts\base_models\lightgbm.joblib
+xgboost,0.5454,0.0146,0.4275,0.0143,0.9088,0.0101,1.6,artifacts\base_models\xgboost.joblib
+hist_gradient_boosting,0.5521,0.021,0.4363,0.0228,0.9062,0.0133,1.67,artifacts\base_models\hist_gradient_boosting.joblib
+random_forest,0.729,0.022,0.569,0.0115,0.8375,0.013,1.84,artifacts\base_models\random_forest.joblib

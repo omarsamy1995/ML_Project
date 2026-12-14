@@ -1,0 +1,7 @@
+scenario,description,delta_tmax_c,delta_tmin_c,rainfall_pct_change,solar_pct_change,mean_yield_t_ha,std_yield_t_ha,median_yield_t_ha,p10_yield_t_ha,p90_yield_t_ha,diff_vs_baseline_t_ha,pct_change_vs_baseline,fields_declining_pct
+Baseline,Historical observed climate conditions (no perturbation).,0.0,0.0,0.0,0.0,9.4585,1.7571,9.5543,7.2089,11.727,0.0,0.0,0.0
+Moderate_Warming_RCP45,"Moderate warming (+1.5 C Tmax, +1.5 C Tmin, -10% Rainfall, +3% Solar).",1.5,1.5,-10.0,3.0,9.2332,1.8492,9.2287,6.5219,11.4716,-0.2253,-2.38,65.0
+Severe_Warming_RCP85,"Severe warming & drying (+3.0 C Tmax, +2.5 C Tmin, -20% Rainfall, +6% Solar).",3.0,2.5,-20.0,6.0,8.853,1.9131,8.9683,6.0951,11.1656,-0.6055,-6.4,73.8
+Severe_Drought,"Acute drought stress (+2.0 C Tmax, +1.0 C Tmin, -35% Rainfall, +8% Solar).",2.0,1.0,-35.0,8.0,8.8291,1.8383,8.8971,6.2554,11.1206,-0.6294,-6.65,77.5
+Warm_and_Wet,"Warmer wetter season (+1.5 C Tmax, +1.5 C Tmin, +20% Rainfall, -4% Solar).",1.5,1.5,20.0,-4.0,8.9927,1.8049,9.0399,6.6136,11.453,-0.4658,-4.92,84.6
+Cool_and_Humid,"Cooler cloudier season (-1.0 C Tmax, -0.5 C Tmin, +15% Rainfall, -8% Solar).",-1.0,-0.5,15.0,-8.0,9.247,1.7362,9.2597,6.9556,11.5622,-0.2115,-2.24,74.2

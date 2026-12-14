@@ -1,0 +1,237 @@
+{
+  "train_rows_raw": 960,
+  "test_rows_raw": 240,
+  "train_rows_clean": 960,
+  "test_rows_clean": 240,
+  "dropped_invalid_target_train": 0,
+  "dropped_invalid_target_test": 0,
+  "raw_features": [
+    "NDVI",
+    "EVI",
+    "GNDVI",
+    "GCVI",
+    "WDRVI",
+    "Sand",
+    "Silt",
+    "Clay",
+    "OM",
+    "pH",
+    "BD",
+    "DEM",
+    "Slope",
+    "Aspect",
+    "Tmax",
+    "Tmin",
+    "Solar_Radiation",
+    "Rainfall"
+  ],
+  "engineered_features": [
+    "Tmean",
+    "Diurnal_Temp_Range",
+    "Moisture_Thermal_Index",
+    "Vigor_Composite",
+    "Soil_Fertility_Ratio"
+  ],
+  "model_features": [
+    "NDVI",
+    "EVI",
+    "GNDVI",
+    "GCVI",
+    "WDRVI",
+    "Sand",
+    "Silt",
+    "Clay",
+    "OM",
+    "pH",
+    "BD",
+    "DEM",
+    "Slope",
+    "Aspect",
+    "Tmax",
+    "Tmin",
+    "Solar_Radiation",
+    "Rainfall",
+    "Tmean",
+    "Diurnal_Temp_Range",
+    "Moisture_Thermal_Index",
+    "Vigor_Composite",
+    "Soil_Fertility_Ratio"
+  ],
+  "target": "Yield",
+  "missing_before_train": {
+    "NDVI": 0,
+    "EVI": 0,
+    "GNDVI": 0,
+    "GCVI": 0,
+    "WDRVI": 0,
+    "Sand": 0,
+    "Silt": 0,
+    "Clay": 0,
+    "OM": 0,
+    "pH": 0,
+    "BD": 0,
+    "DEM": 0,
+    "Slope": 0,
+    "Aspect": 0,
+    "Tmax": 0,
+    "Tmin": 0,
+    "Solar_Radiation": 0,
+    "Rainfall": 0,
+    "Yield": 0
+  },
+  "missing_before_test": {
+    "NDVI": 0,
+    "EVI": 0,
+    "GNDVI": 0,
+    "GCVI": 0,
+    "WDRVI": 0,
+    "Sand": 0,
+    "Silt": 0,
+    "Clay": 0,
+    "OM": 0,
+    "pH": 0,
+    "BD": 0,
+    "DEM": 0,
+    "Slope": 0,
+    "Aspect": 0,
+    "Tmax": 0,
+    "Tmin": 0,
+    "Solar_Radiation": 0,
+    "Rainfall": 0,
+    "Yield": 0
+  },
+  "imputation_medians": {
+    "NDVI": 0.69,
+    "EVI": 0.5266,
+    "GNDVI": 0.6369,
+    "GCVI": 2.0401,
+    "WDRVI": 0.042,
+    "Sand": 32.475,
+    "Silt": 38.64,
+    "Clay": 25.355,
+    "OM": 2.9935,
+    "pH": 6.58,
+    "BD": 1.3,
+    "DEM": 354.3,
+    "Slope": 2.34,
+    "Aspect": 183.6,
+    "Tmax": 27.78,
+    "Tmin": 16.17,
+    "Solar_Radiation": 18.565,
+    "Rainfall": 620.3
+  },
+  "clip_bounds": {
+    "NDVI": [
+      0.4051,
+      0.91
+    ],
+    "EVI": [
+      0.2704,
+      0.7463
+    ],
+    "GNDVI": [
+      0.3606,
+      0.8504
+    ],
+    "GCVI": [
+      0.8,
+      6.7074
+    ],
+    "WDRVI": [
+      -0.3646,
+      0.6359
+    ],
+    "Sand": [
+      9.5818,
+      73.3305
+    ],
+    "Silt": [
+      9.5092,
+      75.7641
+    ],
+    "Clay": [
+      7.5426,
+      68.4727
+    ],
+    "OM": [
+      0.7,
+      6.1336
+    ],
+    "pH": [
+      4.9,
+      8.3
+    ],
+    "BD": [
+      1.0218,
+      1.5489
+    ],
+    "DEM": [
+      60.1032,
+      1314.8928
+    ],
+    "Slope": [
+      0.01,
+      20.3499
+    ],
+    "Aspect": [
+      0.3836,
+      358.6082
+    ],
+    "Tmax": [
+      19.0367,
+      35.1997
+    ],
+    "Tmin": [
+      5.0184,
+      25.0
+    ],
+    "Solar_Radiation": [
+      11.1193,
+      25.1123
+    ],
+    "Rainfall": [
+      213.0294,
+      1041.279
+    ]
+  },
+  "clipped_counts_train": {
+    "NDVI": 2,
+    "EVI": 4,
+    "GNDVI": 4,
+    "GCVI": 2,
+    "WDRVI": 4,
+    "Sand": 4,
+    "Silt": 4,
+    "Clay": 4,
+    "OM": 2,
+    "pH": 0,
+    "BD": 4,
+    "DEM": 4,
+    "Slope": 3,
+    "Aspect": 4,
+    "Tmax": 4,
+    "Tmin": 2,
+    "Solar_Radiation": 4,
+    "Rainfall": 4
+  },
+  "clipped_counts_test": {
+    "NDVI": 1,
+    "EVI": 1,
+    "GNDVI": 3,
+    "GCVI": 4,
+    "WDRVI": 2,
+    "Sand": 1,
+    "Silt": 0,
+    "Clay": 0,
+    "OM": 1,
+    "pH": 0,
+    "BD": 4,
+    "DEM": 0,
+    "Slope": 0,
+    "Aspect": 1,
+    "Tmax": 4,
+    "Tmin": 0,
+    "Solar_Radiation": 0,
+    "Rainfall": 1
+  }
+}
